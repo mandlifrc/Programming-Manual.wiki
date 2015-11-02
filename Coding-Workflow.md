@@ -1,5 +1,3 @@
-# Coding Workflow
-
 ## Table of Contents
 
 TODO
