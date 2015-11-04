@@ -4,4 +4,5 @@
 
 ## Table of Contents
 
-[Coding Workflow](Coding-Workflow)
+* [Coding Workflow](Coding-Workflow)
+* [Project Planning and Scrum](Project-Planning-and-Scrum)
