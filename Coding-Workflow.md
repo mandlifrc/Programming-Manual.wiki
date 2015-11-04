@@ -29,9 +29,9 @@ The coding workflow contains the following high-level steps:
 
 * Links to the current forms can be found at the links below:
 
-	* Programming Checklist	
-	* Subsystem Design Form
-	* Command Design Form  
+	* [Programming Checklist](doc/Programming Checklist.docx)	
+	* [Subsystem Design Form](doc/SubsystemDesignForm.docx)
+	* [Command Design Form](doc/CommandDesignForm.docx) 
 
 * For the programming checklist, complete the "Story Details" section.
 
