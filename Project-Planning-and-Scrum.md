@@ -1,5 +1,3 @@
-# Project Planning and Scrum 
-
 ## The Scrum Board
 The scrum board is where we keep track of our progress for what we’ve finished, what we’re working on, and what we need to work on.  The following table explains each of the different categories on the scrum board.
 
