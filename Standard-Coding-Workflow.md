@@ -1,6 +1,7 @@
 ## Why a Coding Workflow?
 
-The FEAR coding workflow aims to provide a mechanism for ensuring code is designed to meet its objectives, is easily accessible by all team members, and is adequately tested and reviewed.
+The FEAR coding workflow aims to provide a mechanism for ensuring code is designed to meet its objectives, is easily accessible by all team members, and is adequately tested and reviewed. Additionally, the workflow follows that used by GitHub and many companies, which will prepare the FEAR programming team for future projects beyond FRC.
+
 The coding workflow contains the following high-level steps:
 
 1. Identify work to be done and create a story
