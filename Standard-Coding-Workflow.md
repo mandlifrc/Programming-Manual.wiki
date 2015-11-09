@@ -1,4 +1,4 @@
-## Why a Coding Workflow?
+### Why a Coding Workflow?
 
 The FEAR coding workflow aims to provide a mechanism for ensuring code is designed to meet its objectives, is easily accessible by all team members, and is adequately tested and reviewed. Additionally, the workflow follows that used by GitHub and many companies, which will prepare the FEAR programming team for future projects beyond FRC.
 
@@ -13,14 +13,14 @@ The coding workflow contains the following high-level steps:
 7. Perform a code review
 8. Merge pull request into main branch in GitHub
 
-## Identify work to be done and create a story
+### Identify work to be done and create a story
 
 The work performed by the programming team should be broken down into “topics”, or functionality which can be broken down and implemented by a team in one week’s time. In order to avoid complexity, plan to do no more than two simultaneous topics per week on a particular project.
 
 * Work with a mentor to identify a topic that can be implemented and tested within a week's time.
 * Create a Post-it for the post-it for the topic and put on the scrum board.
 
-## Begin a new programming checklist and design form(s)
+### Begin a new programming checklist and design form(s)
 The programming checklists and design forms help to ensure all necessary programming steps have been taken, helping to guarantee code quality.
 
 * Download and print a new programming checklist for each new topic. Complete the Story Details section of the programming checklist.
@@ -32,7 +32,7 @@ The programming checklists and design forms help to ensure all necessary program
 * [Subsystem Design Form](doc/SubsystemDesignForm.docx)
 * [Command Design Form](doc/CommandDesignForm.docx) 
 
-## Create a branch for the topic in GitHub
+### Create a branch for the topic in GitHub
 Create a separate branch for the one or two topics to be worked on. Working on branches allows us to develop and test new features without affecting the master branch. As a result, the master branch stays clean, and contains only quality, released code.
 
 The remainder of the document details how to use GitHub and GitHub Desktop to do code development on separate topic branches. The example assumes two teams are working on features; one on a drivetrain, and a second on the game mech.
@@ -49,7 +49,7 @@ The remainder of the document details how to use GitHub and GitHub Desktop to do
 
 ![View Branches](img/github_view_branches.png)
 
-## Implement the story and perform daily commits to GitHub
+### Implement the story and perform daily commits to GitHub
 
 * From the branch selection drop down menu, select the topic branch you will work on. For this example, let’s start with `drive_train`.
 * Navigate to the repository on the development PC and make code changes. In this case we are adding the `drive_train()` method to `main.c`.
@@ -67,11 +67,11 @@ The remainder of the document details how to use GitHub and GitHub Desktop to do
 
 **Good communication is key for when developing code in a team setting! Make sure your commit messages are detailed, and you keep track of your progress in the design notebook.**
 
-## Test the newly implemented code and perform code review
+### Test the newly implemented code and perform code review
 * Once the implementation is complete, it should be tested to and a code review performed.
 * Complete and fill out any applicable items in the `Implementation`, `Testing and Code Review` sections of the Programming Checklist for the topic.
 
-## Perform a pull request
+### Perform a pull request
 
 A pull request indicates to the rest of the team your branch is ready to go, and can be merged into the master.
 
@@ -79,7 +79,7 @@ A pull request indicates to the rest of the team your branch is ready to go, and
 
 ![Create Pull Request](img/github_create_pull_request.png)
 
-## Merge pull request into main branch in GitHub
+### Merge pull request into main branch in GitHub
 Merging of the pull request into the master branch is performed in GitHub.
 
 * In GitHub, navigate to the `Pull requests` tab on the right-hand side and select `Drivetrain updates`
@@ -90,7 +90,7 @@ Merging of the pull request into the master branch is performed in GitHub.
 
 * Congratulations, the first pull request has been merged!
 
-## Completing and merging a second development topic
+### Completing and merging a second development topic
 As stated previously, this example includes a second development topic, `game_mech`. This section details how a second branch is merged in. If the team is only working on a single topic, the steps below need not be performed.
 
 Similar to the `drive_train`, the `game_mech` development team also commits and synchronizes at least once per session. However, since the drivetrain changes got done first, and are already in the master branch, the `game_mech` branch needs to pull in the new changes from master, address any merge conflicts, test, code review and finally do a pull request.
@@ -99,7 +99,7 @@ Similar to the `drive_train`, the `game_mech` development team also commits and 
 * Make any changes to the code required to ensure everything is working.
 * Test and perform a code review. If everything is correct, create a pull request, and merge the changes into the master.
 
-## Creating a Release in GitHub
+### Creating a Release in GitHub
 Once all pull requests have been merged into master, create a release. A release in GitHub labels your code so it is clear what functionality a particular commit on the master branch. It also makes it easy to revert back to that code if need be.
 * Navigate to the `releases` tab and click `Create a new release`.
 * In the `tag version`, specify a version that is comprised of the week and day, i.e. 2.7 for week 2, 7th day of the week (Saturday)
