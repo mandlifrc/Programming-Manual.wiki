@@ -15,15 +15,15 @@ The coding workflow contains the following high-level steps:
 
 ### Identify work to be done and create a story
 
-The work performed by the programming team should be broken down into “topics”, or functionality which can be broken down and implemented by a team in one week’s time. In order to avoid complexity, plan to do no more than two simultaneous topics per week on a particular project.
+The work performed by the programming team should be broken down into “topics”, or functionality which can be implemented by a team in one week’s time. In order to avoid complexity, plan to do no more than two simultaneous topics per week on a particular project.
 
 * Work with a mentor to identify a topic that can be implemented and tested within a week's time.
-* Create a Post-it for the post-it for the topic and put on the scrum board.
+* Create a Post-it for for the topic and put on the scrum board.
 
 ### Begin a new programming checklist and design form(s)
 The programming checklists and design forms help to ensure all necessary programming steps have been taken, helping to guarantee code quality.
 
-* Download and print a new programming checklist for each new topic. Complete the Story Details section of the programming checklist.
+* Download and print a new programming checklist for each new topic. Complete the `Story Details` section of the programming checklist.
 * Download and print design form(s) for your feature. Depending on the complexity of the feature, you may need multiple design forms.
 * Complete the design forms before coding starts.
 
